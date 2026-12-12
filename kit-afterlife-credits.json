@@ -1347,5 +1347,361 @@
     "kit": "Rovine",
     "author": "Afterlife",
     "license": "original Afterlife"
+  },
+  "af_bank_straight": {
+    "asset": "af_bank_straight.glb",
+    "author": "Afterlife",
+    "license": "Afterlife – asset originale",
+    "kit": "Esterno",
+    "scale": 1,
+    "solid": false,
+    "footprint": [
+      1,
+      1
+    ],
+    "size_xyz": [
+      1.2664,
+      0.4027,
+      0.5503
+    ],
+    "triangles": 660,
+    "label": "Sponda diritta",
+    "category": "Natura"
+  },
+  "af_bank_inward": {
+    "asset": "af_bank_inward.glb",
+    "author": "Afterlife",
+    "license": "Afterlife – asset originale",
+    "kit": "Esterno",
+    "scale": 1,
+    "solid": false,
+    "footprint": [
+      1,
+      1
+    ],
+    "size_xyz": [
+      0.8333,
+      0.4027,
+      0.7764
+    ],
+    "triangles": 736,
+    "label": "Sponda · angolo interno",
+    "category": "Natura"
+  },
+  "af_bank_outward": {
+    "asset": "af_bank_outward.glb",
+    "author": "Afterlife",
+    "license": "Afterlife – asset originale",
+    "kit": "Esterno",
+    "scale": 1,
+    "solid": false,
+    "footprint": [
+      1,
+      1
+    ],
+    "size_xyz": [
+      1.0836,
+      0.4105,
+      0.9649
+    ],
+    "triangles": 788,
+    "label": "Sponda · angolo esterno",
+    "category": "Natura"
+  },
+  "af_bank_well": {
+    "asset": "af_bank_well.glb",
+    "author": "Afterlife",
+    "license": "Afterlife – asset originale",
+    "kit": "Esterno",
+    "scale": 1,
+    "solid": true,
+    "footprint": [
+      1,
+      1
+    ],
+    "size_xyz": [
+      1.211,
+      1.4626,
+      1.1269
+    ],
+    "triangles": 8792,
+    "label": "Pozzo in pietra",
+    "category": "Natura"
+  },
+  "af_bank_stepping": {
+    "asset": "af_bank_stepping.glb",
+    "author": "Afterlife",
+    "license": "Afterlife – asset originale",
+    "kit": "Esterno",
+    "scale": 1,
+    "solid": false,
+    "footprint": [
+      1,
+      1
+    ],
+    "size_xyz": [
+      1.1493,
+      0.2378,
+      0.6677
+    ],
+    "triangles": 756,
+    "label": "Guado di pietre",
+    "category": "Strutture",
+    "bridge": true,
+    "passage_axis": "width",
+    "deck_height": 0.17
+  },
+  "af_bank_rock_ramp": {
+    "asset": "af_bank_rock_ramp.glb",
+    "author": "Afterlife",
+    "license": "Afterlife – asset originale",
+    "kit": "Esterno",
+    "scale": 1,
+    "solid": false,
+    "footprint": [
+      1,
+      1
+    ],
+    "size_xyz": [
+      1.0207,
+      0.7966,
+      1.2231
+    ],
+    "triangles": 1356,
+    "label": "Rampa di roccia",
+    "category": "Scale",
+    "stair": true
+  },
+  "af_altered_scoria": {
+    "asset": "af_altered_scoria.glb",
+    "author": "Afterlife",
+    "category": "Nemici kit",
+    "label": "Granchio di scoria",
+    "scale": 0.67,
+    "size_xyz": [
+      2.05,
+      1.66,
+      0.91
+    ],
+    "solid": true,
+    "enemy": true,
+    "license": "Afterlife – asset originale",
+    "rig_and_animations": "Kay Lousberg, KayKit Character Pack: Skeletons, CC0 1.0; only rig and 8 animation clips",
+    "source": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0"
+  },
+  "af_altered_rubble": {
+    "asset": "af_altered_rubble.glb",
+    "author": "Afterlife",
+    "category": "Decorazioni",
+    "label": "Macere di cava",
+    "scale": 1,
+    "size_xyz": [
+      0.92,
+      0.36,
+      0.78
+    ],
+    "solid": false,
+    "license": "Afterlife – asset originale"
+  },
+  "af_altered_monument": {
+    "asset": "af_altered_monument.glb",
+    "author": "Afterlife",
+    "category": "Decorazioni",
+    "label": "Monumento spaccato",
+    "scale": 1,
+    "size_xyz": [
+      0.8,
+      0.86,
+      0.63
+    ],
+    "solid": true,
+    "license": "Afterlife – asset originale"
+  },
+  "af_altered_crystal": {
+    "asset": "af_altered_crystal.glb",
+    "author": "Afterlife",
+    "category": "Decorazioni",
+    "label": "Colonia di cristalli",
+    "scale": 1,
+    "size_xyz": [
+      0.88,
+      1.02,
+      0.76
+    ],
+    "solid": false,
+    "license": "Afterlife – asset originale"
+  },
+  "af_mkt_piazza": {
+    "label": "Pavé della piazza",
+    "asset": "af_mkt_piazza.glb",
+    "size_xyz": [
+      1.2,
+      0.157,
+      1.2
+    ],
+    "bounds_xyz": [
+      [
+        -0.6,
+        0.6
+      ],
+      [
+        -0.15,
+        0.007
+      ],
+      [
+        -0.6,
+        0.6
+      ]
+    ],
+    "kit": "Piazza",
+    "scale": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Afterlife – asset originale",
+    "author": "Afterlife",
+    "triangles": 10452,
+    "category": "Terreni",
+    "solid": false,
+    "floor_surface_y": 0.007
+  },
+  "af_mkt_counter": {
+    "label": "Banco di vendita modulare",
+    "asset": "af_mkt_counter.glb",
+    "size_xyz": [
+      1.2,
+      0.949,
+      0.713
+    ],
+    "bounds_xyz": [
+      [
+        -0.6,
+        0.6
+      ],
+      [
+        0.0005,
+        0.9495
+      ],
+      [
+        -0.3435,
+        0.3695
+      ]
+    ],
+    "kit": "Piazza",
+    "scale": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Afterlife – asset originale",
+    "author": "Afterlife",
+    "triangles": 5928,
+    "category": "Arredi",
+    "solid": true
+  },
+  "af_mkt_awning": {
+    "label": "Bancarella con telo",
+    "asset": "af_mkt_awning.glb",
+    "size_xyz": [
+      1.19428,
+      2.3755,
+      1.198
+    ],
+    "bounds_xyz": [
+      [
+        -0.595,
+        0.59928
+      ],
+      [
+        0.0005,
+        2.376
+      ],
+      [
+        -0.599,
+        0.599
+      ]
+    ],
+    "kit": "Piazza",
+    "scale": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Afterlife – asset originale",
+    "author": "Afterlife",
+    "triangles": 12504,
+    "category": "Strutture",
+    "solid": false,
+    "passage_axis": "depth"
+  },
+  "af_mkt_sign": {
+    "label": "Insegna della pera",
+    "asset": "af_mkt_sign.glb",
+    "size_xyz": [
+      0.839,
+      1.1635,
+      0.51
+    ],
+    "bounds_xyz": [
+      [
+        -0.4195,
+        0.4195
+      ],
+      [
+        0,
+        1.1635
+      ],
+      [
+        -0.255,
+        0.255
+      ]
+    ],
+    "kit": "Piazza",
+    "scale": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Afterlife – asset originale",
+    "author": "Afterlife",
+    "triangles": 3760,
+    "category": "Decorazioni",
+    "solid": true
+  },
+  "af_mkt_facade": {
+    "label": "Facciata con arco aperto",
+    "asset": "af_mkt_facade.glb",
+    "size_xyz": [
+      1.2,
+      2.1715,
+      0.5785
+    ],
+    "bounds_xyz": [
+      [
+        -0.6,
+        0.6
+      ],
+      [
+        0,
+        2.1715
+      ],
+      [
+        -0.267,
+        0.3115
+      ]
+    ],
+    "kit": "Piazza",
+    "scale": 1,
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Afterlife – asset originale",
+    "author": "Afterlife",
+    "triangles": 6792,
+    "category": "Strutture",
+    "solid": false,
+    "passage_axis": "depth"
   }
 }
