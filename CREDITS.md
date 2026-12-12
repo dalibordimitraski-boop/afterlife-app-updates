@@ -28,3 +28,6 @@ Motore: Godot Engine 4.7.2 stable, licenza MIT.
 ## Builder Windows V12
 - Kit Piazza, Sponde e Scoria: modelli originali Afterlife. Per il Granchio di scoria soltanto, scheletro e otto animazioni derivano da [KayKit Character Pack: Skeletons](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0), di Kay Lousberg, licenza CC0 1.0. Mesh e materiali del nemico sono originali.
 - Segnali sonori di porte, ricompense e scontri sintetizzati per Afterlife. Nessun campione del video di riferimento è incluso.
+
+## Builder Windows V14
+Ambienti posizionali e segnali di nuoto, scala e piattaforma sintetizzati per Afterlife; nessun campione esterno.
