@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://uwxsjegjptsihqvamlrw.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Afterlife – Accesso</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+         background: radial-gradient(ellipse at 50% 30%, #2a210a 0%, #0b0a07 60%, #000 100%);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #f3ead2; text-align: center; }
+  main { max-width: 420px; }
+  .logo { font-size: 96px; font-weight: 800; line-height: 1; color: #e9b949; text-shadow: 0 0 24px rgba(233,185,73,.55); letter-spacing: -2px; }
+  h1 { font-size: 22px; margin: 18px 0 8px; letter-spacing: .5px; }
+  p { font-size: 16px; line-height: 1.5; color: #d8cfb8; margin: 8px 0; }
+  .ok h1 { color: #e9b949; }
+  .err h1 { color: #ff7a6b; }
+  .spin { width: 28px; height: 28px; border: 3px solid #4a3b12; border-top-color: #e9b949; border-radius: 50%; margin: 18px auto; animation: r 1s linear infinite; }
+  @keyframes r { to { transform: rotate(360deg); } }
+  small { display: block; margin-top: 28px; color: #8a8068; font-size: 12px; }
+</style>
+</head>
+<body>
+<main id="box">
+  <div class="logo">A</div>
+  <h1 id="t">Afterlife Padova</h1>
+  <p id="m">Per accedere apri l'app e tocca “Continua con Google”.</p>
+  <div id="s" class="spin" hidden></div>
+  <small>Afterlife Padova</small>
+</main>
+<script>
+(function () {
+  var SUPA = "https://uwxsjegjptsihqvamlrw.supabase.co";
+  var KEY = "sb_publishable_IMKk9hRP2JNs9uW9DdYhlQ_KNdeG1Oi";
+  var $ = function (id) { return document.getElementById(id); };
+  function show(kind, title, msg, spin) {
+    $("box").className = kind || "";
+    $("t").textContent = title;
+    $("m").textContent = msg;
+    $("s").hidden = !spin;
+  }
+  function params(s) {
+    var o = {}, p = new URLSearchParams(s.replace(/^[#?]/, ""));
+    p.forEach(function (v, k) { o[k] = v; });
+    return o;
+  }
+  function rpc(fn, body) {
+    return fetch(SUPA + "/rest/v1/rpc/" + fn, {
+      method: "POST",
+      headers: { "apikey": KEY, "Content-Type": "application/json" },
+      body: JSON.stringify(body)
+    }).then(function (r) { return r.ok ? r.json() : false; }).catch(function () { return false; });
+  }
+
+  var q = params(location.search);
+  var f = params(location.hash);
+  var h = /^[0-9a-f]{64}$/.test(q.h || "") ? q.h : "";
+  // i token non devono restare nell'indirizzo né nella cronologia
+  if (location.hash) history.replaceState(null, "", location.pathname + (h ? "?h=" + h : ""));
+
+  if (f.access_token && f.refresh_token) {
+    if (!h) {
+      // conferma email o altro link di Supabase: nessuna app in attesa, i token non si usano
+      if (f.type === "recovery") show("", "Link ricevuto", "Il reset della password non è ancora disponibile nell'app. Riprova più avanti.");
+      else show("ok", "Email confermata", "Torna nell'app Afterlife e accedi.");
+      return;
+    }
+    show("", "Quasi fatto…", "Sto completando l'accesso.", true);
+    rpc("handoff_put", { p_hash: h, p_access: f.access_token, p_refresh: f.refresh_token }).then(function (ok) {
+      if (ok === true) show("ok", "Accesso completato", "Torna nell'app Afterlife: ti sta aspettando.");
+      else show("err", "Non sono riuscito a completare", "Torna nell'app e riprova con “Continua con Google”.");
+    });
+  } else if (f.error || f.error_code) {
+    var code = (f.error_code || f.error || "errore").toLowerCase().replace(/[^a-z0-9_]/g, "_").slice(0, 60);
+    var already = code === "identity_already_exists";
+    var msg = already ? "Questo account Google esiste già. Torna nell'app per continuare."
+                      : "Accesso non riuscito. Torna nell'app e riprova.";
+    show("err", already ? "Account già esistente" : "Accesso non riuscito", msg, !!h);
+    if (h) rpc("handoff_error", { p_hash: h, p_code: code }).then(function () { $("s").hidden = true; });
+  }
+})();
+</script>
+</body>
+</html>
