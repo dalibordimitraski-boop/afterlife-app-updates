@@ -31,3 +31,6 @@ Motore: Godot Engine 4.7.2 stable, licenza MIT.
 
 ## Builder Windows V14
 Ambienti posizionali e segnali di nuoto, scala e piattaforma sintetizzati per Afterlife; nessun campione esterno.
+
+## Builder Windows V16
+Gocciolio della cripta, Vento alla finestra e Fruscio del bosco: loop originali sintetizzati per Afterlife, senza campioni esterni né audio dal filmato di riferimento.
