@@ -3,7 +3,7 @@
     "asset": "af_tav_bancone_dritto.glb",
     "label": "Bancone dritto",
     "category": "Bancone e bottigliera",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       2.403,
@@ -22,7 +22,7 @@
     "asset": "af_tav_bancone_angolo.glb",
     "label": "Bancone ad angolo",
     "category": "Bancone e bottigliera",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.082,
@@ -41,7 +41,7 @@
     "asset": "af_tav_varco_apribile.glb",
     "label": "Varco apribile",
     "category": "Bancone e bottigliera",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.19,
@@ -61,7 +61,7 @@
     "asset": "af_tav_bottigliera.glb",
     "label": "Bottigliera",
     "category": "Bancone e bottigliera",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.264,
@@ -80,7 +80,7 @@
     "asset": "af_tav_sgabello.glb",
     "label": "Sgabello",
     "category": "Sedute",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       0.643,
@@ -99,7 +99,7 @@
     "asset": "af_tav_sedia.glb",
     "label": "Sedia",
     "category": "Sedute",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       0.79,
@@ -118,7 +118,7 @@
     "asset": "af_tav_round_table.glb",
     "label": "Tavolo tondo",
     "category": "Arredi",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.06881,
@@ -137,7 +137,7 @@
     "asset": "af_tav_long_table.glb",
     "label": "Tavolo lungo",
     "category": "Arredi",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       2.325,
@@ -156,7 +156,7 @@
     "asset": "af_tav_bench.glb",
     "label": "Panca",
     "category": "Arredi",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       2.295,
@@ -175,7 +175,7 @@
     "asset": "af_tav_wall_lantern.glb",
     "label": "Lanterna a muro",
     "category": "Luci",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       0.276,
@@ -198,7 +198,7 @@
     "asset": "af_tav_table_lantern.glb",
     "label": "Lanterna da tavolo",
     "category": "Luci",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       0.276,
@@ -218,7 +218,7 @@
     "asset": "af_tav_portal.glb",
     "label": "Portale",
     "category": "Portali e gioco",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.172,
@@ -238,7 +238,7 @@
     "asset": "af_tav_rovere_chiaro.glb",
     "label": "Rovere chiaro",
     "category": "Terreni",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -257,7 +257,7 @@
     "asset": "af_tav_noce_scuro.glb",
     "label": "Noce scuro",
     "category": "Terreni",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -276,7 +276,7 @@
     "asset": "af_tav_parquet_a_spina.glb",
     "label": "Parquet a spina",
     "category": "Terreni",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -295,7 +295,7 @@
     "asset": "af_tav_pietra_verde.glb",
     "label": "Pietra verde",
     "category": "Terreni",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -314,7 +314,7 @@
     "asset": "af_tav_cotto.glb",
     "label": "Cotto",
     "category": "Terreni",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -333,7 +333,7 @@
     "asset": "af_tav_muro_pieno.glb",
     "label": "Muro pieno",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -352,7 +352,7 @@
     "asset": "af_tav_muro_intonacato.glb",
     "label": "Muro intonacato",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -371,7 +371,7 @@
     "asset": "af_tav_mezzo_muro.glb",
     "label": "Mezzo muro",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -390,7 +390,7 @@
     "asset": "af_tav_divisorio_basso.glb",
     "label": "Divisorio basso",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -409,7 +409,7 @@
     "asset": "af_tav_finestra.glb",
     "label": "Finestra",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -428,7 +428,7 @@
     "asset": "af_tav_porta_aperta.glb",
     "label": "Porta aperta",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -447,7 +447,7 @@
     "asset": "af_tav_porta_chiusa.glb",
     "label": "Porta chiusa",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -466,7 +466,7 @@
     "asset": "af_tav_arco.glb",
     "label": "Arco",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -485,7 +485,7 @@
     "asset": "af_tav_passavivande.glb",
     "label": "Passavivande",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -504,7 +504,7 @@
     "asset": "af_tav_listelli.glb",
     "label": "Listelli",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -523,7 +523,7 @@
     "asset": "af_tav_angolo_interno.glb",
     "label": "Angolo interno",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       0.7155,
@@ -542,7 +542,7 @@
     "asset": "af_tav_angolo_esterno.glb",
     "label": "Angolo esterno",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       0.712,
@@ -561,7 +561,7 @@
     "asset": "af_tav_giunto_t.glb",
     "label": "Giunto T",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -580,7 +580,7 @@
     "asset": "af_tav_incrocio.glb",
     "label": "Incrocio",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       1.2,
@@ -599,7 +599,7 @@
     "asset": "af_tav_pilastro.glb",
     "label": "Pilastro",
     "category": "Strutture",
-    "scale": 1.0,
+    "scale": 1,
     "kit": "Taverna",
     "size_xyz": [
       0.2,
@@ -613,5 +613,483 @@
     ],
     "author": "Afterlife",
     "license": "Afterlife – asset originale"
+  },
+  "af_cast_mura_merlate": {
+    "label": "Mura merlate",
+    "category": "Strutture",
+    "solid": true,
+    "kit": "Castello",
+    "footprint": [
+      3,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 9904,
+    "asset": "af_cast_mura_merlate.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      3.67,
+      2.4465,
+      0.68
+    ]
+  },
+  "af_cast_cammino_di_ronda": {
+    "label": "Cammino di ronda",
+    "category": "Strutture",
+    "solid": false,
+    "kit": "Castello",
+    "footprint": [
+      3,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "platform_levels": 2,
+    "passage_axis": "width",
+    "triangles": 17796,
+    "asset": "af_cast_cammino_di_ronda.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      3.66,
+      2.1665,
+      1.43568
+    ]
+  },
+  "af_cast_torre_d_angolo": {
+    "label": "Torre d’angolo",
+    "category": "Strutture",
+    "solid": true,
+    "kit": "Castello",
+    "footprint": [
+      2,
+      2
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 20864,
+    "asset": "af_cast_torre_d_angolo.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      2.414,
+      4.13,
+      2.34
+    ]
+  },
+  "af_cast_portone": {
+    "label": "Portone",
+    "category": "Strutture",
+    "solid": true,
+    "kit": "Castello",
+    "footprint": [
+      3,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "openable": true,
+    "passage_axis": "depth",
+    "triangles": 24380,
+    "asset": "af_cast_portone.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      3.6,
+      3.7505,
+      0.874
+    ]
+  },
+  "af_cast_tavola_del_consiglio": {
+    "label": "Tavola del consiglio",
+    "category": "Arredi",
+    "solid": true,
+    "kit": "Castello",
+    "footprint": [
+      3,
+      2
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 18820,
+    "asset": "af_cast_tavola_del_consiglio.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      3.574,
+      1.19105,
+      1.634
+    ]
+  },
+  "af_cast_braciere_di_bronzo": {
+    "label": "Braciere di bronzo",
+    "category": "Luci",
+    "solid": true,
+    "kit": "Castello",
+    "footprint": [
+      2,
+      2
+    ],
+    "license": "Originale Afterlife",
+    "emitter": true,
+    "triangles": 15152,
+    "asset": "af_cast_braciere_di_bronzo.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.92,
+      1.47772,
+      1.75
+    ]
+  },
+  "af_cast_gothic_window": {
+    "label": "Finestra gotica",
+    "category": "Strutture",
+    "solid": true,
+    "kit": "Castello",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 19052,
+    "asset": "af_cast_gothic_window.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.2,
+      2.321,
+      0.474
+    ]
+  },
+  "af_cast_ogival_arch": {
+    "label": "Arco a sesto acuto",
+    "category": "Strutture",
+    "solid": false,
+    "kit": "Castello",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "passage_axis": "depth",
+    "triangles": 17076,
+    "asset": "af_cast_ogival_arch.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.201,
+      2.32,
+      0.467
+    ]
+  },
+  "af_cast_court_stairs": {
+    "label": "Scala di corte",
+    "category": "Scale",
+    "solid": false,
+    "kit": "Castello",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "stair": true,
+    "triangles": 10000,
+    "asset": "af_cast_court_stairs.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.198,
+      0.911,
+      1.1935
+    ]
+  },
+  "af_cast_heraldic_floor": {
+    "label": "Pavimento araldico",
+    "category": "Terreni",
+    "solid": false,
+    "kit": "Castello",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "floor_surface_y": 0,
+    "triangles": 11916,
+    "asset": "af_cast_heraldic_floor.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.2,
+      0.081,
+      1.2
+    ]
+  },
+  "af_cast_royal_throne": {
+    "label": "Trono",
+    "category": "Arredi",
+    "solid": true,
+    "kit": "Castello",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 12934,
+    "asset": "af_cast_royal_throne.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.099,
+      1.906,
+      0.921
+    ]
+  },
+  "af_cast_royal_standard": {
+    "label": "Stendardo reale",
+    "category": "Decorazioni",
+    "solid": false,
+    "kit": "Castello",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "wall_mount": true,
+    "mount_height": 0.79,
+    "back_plane": -0.02,
+    "triangles": 14100,
+    "asset": "af_cast_royal_standard.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.14464,
+      1.43109,
+      0.17066
+    ]
+  },
+  "af_ext_lawn": {
+    "label": "Prato",
+    "category": "Terreni",
+    "solid": false,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "floor_surface_y": 0,
+    "triangles": 19014,
+    "asset": "af_ext_lawn.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.2,
+      0.31231,
+      1.2
+    ]
+  },
+  "af_ext_trail_straight": {
+    "label": "Sentiero dritto",
+    "category": "Terreni",
+    "solid": false,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "floor_surface_y": 0,
+    "triangles": 13256,
+    "asset": "af_ext_trail_straight.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.2,
+      0.29799,
+      1.2
+    ]
+  },
+  "af_ext_trail_curve": {
+    "label": "Curva del sentiero",
+    "category": "Terreni",
+    "solid": false,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "floor_surface_y": 0,
+    "triangles": 14830,
+    "asset": "af_ext_trail_curve.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.2,
+      0.31603,
+      1.2
+    ]
+  },
+  "af_ext_stream": {
+    "label": "Ruscello",
+    "category": "Terreni",
+    "solid": false,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "floor_surface_y": 0,
+    "water": true,
+    "triangles": 15292,
+    "asset": "af_ext_stream.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.2,
+      0.3212,
+      1.2
+    ]
+  },
+  "af_ext_bridge": {
+    "label": "Ponte di legno",
+    "category": "Strutture",
+    "solid": false,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "passage_axis": "width",
+    "bridge": true,
+    "deck_height": 0.19,
+    "triangles": 19392,
+    "asset": "af_ext_bridge.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.54386,
+      1.30428,
+      0.93011
+    ]
+  },
+  "af_ext_fence": {
+    "label": "Recinto",
+    "category": "Strutture",
+    "solid": true,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 13710,
+    "asset": "af_ext_fence.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.20011,
+      0.6211,
+      0.13245
+    ]
+  },
+  "af_ext_gate": {
+    "label": "Cancello",
+    "category": "Strutture",
+    "solid": true,
+    "kit": "Esterno",
+    "footprint": [
+      3,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "openable": true,
+    "passage_axis": "depth",
+    "triangles": 12544,
+    "asset": "af_ext_gate.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      2.42982,
+      1.376,
+      0.45782
+    ]
+  },
+  "af_ext_lamp": {
+    "label": "Lampione",
+    "category": "Luci",
+    "solid": true,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "emitter": true,
+    "triangles": 7280,
+    "asset": "af_ext_lamp.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.2179,
+      1.545,
+      0.36795
+    ]
+  },
+  "af_ext_oak": {
+    "label": "Quercia",
+    "category": "Natura",
+    "solid": true,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 16112,
+    "asset": "af_ext_oak.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      2.82056,
+      2.07079,
+      1.51565
+    ]
+  },
+  "af_ext_autumn_maple": {
+    "label": "Acero d’autunno",
+    "category": "Natura",
+    "solid": true,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 13666,
+    "asset": "af_ext_autumn_maple.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      2.61034,
+      2.22062,
+      1.3952
+    ]
+  },
+  "af_ext_flowering_shrub": {
+    "label": "Cespuglio fiorito",
+    "category": "Natura",
+    "solid": true,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 22128,
+    "asset": "af_ext_flowering_shrub.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.07752,
+      0.67539,
+      0.91335
+    ]
+  },
+  "af_ext_mossy_rock": {
+    "label": "Masso muschioso",
+    "category": "Natura",
+    "solid": true,
+    "kit": "Esterno",
+    "footprint": [
+      1,
+      1
+    ],
+    "license": "Originale Afterlife",
+    "triangles": 13074,
+    "asset": "af_ext_mossy_rock.glb",
+    "author": "Afterlife",
+    "size_xyz": [
+      1.25336,
+      0.74429,
+      0.86301
+    ]
   }
 }
