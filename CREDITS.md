@@ -1,6 +1,6 @@
 # Crediti e licenze
 
-Nessuna immagine generata da IA. Tutti gli asset sono di artisti reali con licenza libera.
+I kit originali Taverna Afterlife sono modelli 3D del progetto. Le risorse di terze parti mantengono le licenze elencate qui sotto.
 
 | Asset | Fonte | Licenza |
 |---|---|---|
