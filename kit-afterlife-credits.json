@@ -1091,5 +1091,261 @@
       0.74429,
       0.86301
     ]
+  },
+  "af_sr_blank": {
+    "asset": "af_sr_blank.glb",
+    "label": "Ombra della stanza",
+    "category": "Terreni",
+    "solid": false,
+    "size_xyz": [
+      1.2,
+      0.09,
+      1.2
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife",
+    "floor_surface_y": 0
+  },
+  "af_sr_plain_ramp": {
+    "asset": "af_sr_plain_ramp.glb",
+    "label": "Rampa in lastre",
+    "category": "Scale",
+    "solid": false,
+    "size_xyz": [
+      1.192,
+      0.8995,
+      1.193
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife",
+    "stair": true
+  },
+  "af_sr_slate": {
+    "asset": "af_sr_slate.glb",
+    "label": "Dalle grigia della Sala",
+    "category": "Terreni",
+    "solid": false,
+    "size_xyz": [
+      1.2,
+      0.1119,
+      1.2
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife",
+    "floor_surface_y": 0
+  },
+  "af_sr_dirt": {
+    "asset": "af_sr_dirt.glb",
+    "label": "Terra bruna delle Rovine",
+    "category": "Terreni",
+    "solid": false,
+    "size_xyz": [
+      1.2,
+      0.1062,
+      1.2
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife",
+    "floor_surface_y": 0
+  },
+  "af_sr_dirt_edge": {
+    "asset": "af_sr_dirt_edge.glb",
+    "label": "Bordo di terra irregolare",
+    "category": "Terreni",
+    "solid": false,
+    "size_xyz": [
+      1.2,
+      0.128,
+      1.2
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife",
+    "floor_surface_y": 0
+  },
+  "af_sr_relic_wall": {
+    "asset": "af_sr_relic_wall.glb",
+    "label": "Bassorilievo verde",
+    "category": "Strutture",
+    "solid": true,
+    "size_xyz": [
+      1.196,
+      2.629,
+      0.549
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife"
+  },
+  "af_sr_plain_wall": {
+    "asset": "af_sr_plain_wall.glb",
+    "label": "Muro brunito delle Rovine",
+    "category": "Strutture",
+    "solid": true,
+    "size_xyz": [
+      1.2,
+      2.31,
+      0.497
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife"
+  },
+  "af_sr_small_gate": {
+    "asset": "af_sr_small_gate.glb",
+    "label": "Saracinesca delle Rovine",
+    "category": "Strutture",
+    "solid": true,
+    "size_xyz": [
+      1.186,
+      2.301,
+      0.63
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife",
+    "openable": true,
+    "passage_axis": "depth"
+  },
+  "af_sr_red_plate": {
+    "asset": "af_sr_red_plate.glb",
+    "label": "Piastra rossa incassata",
+    "category": "Terreni",
+    "solid": false,
+    "size_xyz": [
+      1.2,
+      0.1795,
+      1.2
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife",
+    "floor_surface_y": 0
+  },
+  "af_sr_green_glow": {
+    "asset": "af_sr_green_glow.glb",
+    "label": "Altare del Cristallo Verde",
+    "category": "Decorazioni",
+    "solid": true,
+    "size_xyz": [
+      0.67,
+      0.8701,
+      0.6753
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife"
+  },
+  "af_sr_ritual_echo": {
+    "asset": "af_sr_ritual_echo.glb",
+    "label": "Idolo del Rito",
+    "category": "Portali e gioco",
+    "solid": true,
+    "size_xyz": [
+      0.5135,
+      0.792,
+      0.4778
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife"
+  },
+  "af_sr_ladder": {
+    "asset": "af_sr_ladder.glb",
+    "label": "Scala rossa delle Rovine",
+    "category": "Portali e gioco",
+    "solid": false,
+    "size_xyz": [
+      0.719,
+      2.978,
+      0.2235
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife",
+    "portal": true
+  },
+  "af_sr_ladder_prop": {
+    "asset": "af_sr_ladder_prop.glb",
+    "label": "Scala rossa a pioli",
+    "category": "Decorazioni",
+    "solid": false,
+    "size_xyz": [
+      0.719,
+      2.978,
+      0.2235
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "scale": 1,
+    "kit": "Rovine",
+    "author": "Afterlife",
+    "license": "original Afterlife"
   }
 }
