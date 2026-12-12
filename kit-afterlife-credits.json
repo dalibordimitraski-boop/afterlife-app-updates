@@ -1703,5 +1703,112 @@
     "category": "Strutture",
     "solid": false,
     "passage_axis": "depth"
+  },
+  "af_dun_slate": {
+    "asset": "af_dun_slate.glb",
+    "author": "Afterlife Padova",
+    "category": "Terreni",
+    "label": "Selce azzurra",
+    "license": "Afterlife – asset originale",
+    "scale": 1,
+    "size_xyz": [
+      1.2,
+      0.123204,
+      1.2
+    ],
+    "solid": false,
+    "triangles": 2160,
+    "footprint": [
+      1,
+      1
+    ],
+    "note": "Base chiusa 1.20 × 1.20 m; layer pavimento."
+  },
+  "af_dun_wall": {
+    "asset": "af_dun_wall.glb",
+    "author": "Afterlife Padova",
+    "category": "Strutture",
+    "label": "Muro della Cripta",
+    "license": "Afterlife – asset originale",
+    "scale": 1,
+    "size_xyz": [
+      1.198,
+      1.96,
+      0.496365
+    ],
+    "solid": true,
+    "triangles": 4948,
+    "footprint": [
+      1,
+      1
+    ],
+    "note": "Pezzo centrato: estremi ±0.60 m."
+  },
+  "af_dun_arch": {
+    "asset": "af_dun_arch.glb",
+    "author": "Afterlife Padova",
+    "category": "Strutture",
+    "label": "Arco del custode",
+    "license": "Afterlife – asset originale",
+    "scale": 1,
+    "size_xyz": [
+      1.2,
+      2.025,
+      0.52991
+    ],
+    "solid": false,
+    "triangles": 7592,
+    "footprint": [
+      1,
+      1
+    ],
+    "note": "Vano fisico libero al centro, larghezza utile minima 0.70 m."
+  },
+  "af_dun_torch": {
+    "asset": "af_dun_torch.glb",
+    "author": "Afterlife Padova",
+    "category": "Decorazioni",
+    "label": "Torcia del guardiano",
+    "license": "Afterlife – asset originale",
+    "scale": 1,
+    "size_xyz": [
+      0.255,
+      0.819374,
+      0.400805
+    ],
+    "solid": false,
+    "triangles": 4076,
+    "footprint": [
+      1,
+      1
+    ],
+    "note": "Braciere emissivo separato; piastra piana sul retro.",
+    "role": "wall_mount",
+    "mount_height": 0.79,
+    "mount_z_offset": 0.2
+  },
+  "af_dun_stair": {
+    "asset": "af_dun_stair.glb",
+    "author": "Afterlife Padova",
+    "category": "Strutture",
+    "label": "Scala della Cripta",
+    "license": "Afterlife – asset originale",
+    "scale": 1,
+    "size_xyz": [
+      1.194,
+      0.823,
+      1.197
+    ],
+    "solid": false,
+    "triangles": 5376,
+    "footprint": [
+      1,
+      1
+    ],
+    "note": "Scala alta 0.78 m, in salita verso -Z Godot; treads sotto rampa logica.",
+    "role": "stair",
+    "logical_step": 0.78,
+    "high_axis": "-Z",
+    "lower_tread_base": -0.043
   }
 }
