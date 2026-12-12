@@ -1,0 +1,1738 @@
+{
+  "dungeon_arch": {
+    "asset": "new_dungeon_arch.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Arco aperto",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.29500013589859
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_arched.gltf.glb",
+    "triangles": 724,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_arch_window": {
+    "asset": "new_dungeon_arch_window.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Finestra ad arco con grata",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.294999957084656
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_archedwindow_gated.gltf.glb",
+    "triangles": 732,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_banner": {
+    "asset": "new_dungeon_banner.glb",
+    "author": "Kay Lousberg",
+    "category": "Decorazioni",
+    "label": "Drappo da sala",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.774387180805206,
+      1.65000009536743,
+      0.161015406250954
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/banner_patternC_red.gltf.glb",
+    "triangles": 97,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_barrier": {
+    "asset": "new_dungeon_barrier.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Barriera bassa",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.819999992847443,
+      0.147499993443489
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/barrier.gltf.glb",
+    "triangles": 90,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_barrier_corner": {
+    "asset": "new_dungeon_barrier_corner.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Angolo di barriera",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.1800000667572,
+      0.819999992847443,
+      1.1800000667572
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/barrier_corner.gltf.glb",
+    "triangles": 128,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_bed": {
+    "asset": "new_dungeon_bed.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Letto della taverna",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.00595712661743,
+      0.656452715396881,
+      1.1800000667572
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/bed_decorated.gltf.glb",
+    "triangles": 1410,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_box": {
+    "asset": "new_dungeon_box.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Cassa da trasporto",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.75,
+      0.75,
+      0.750000059604645
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/box_large.gltf.glb",
+    "triangles": 188,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_box_props": {
+    "asset": "new_dungeon_box_props.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Cassetta con provviste",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.522466778755188,
+      0.520000040531158,
+      0.521548986434937
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/box_small_decorated.gltf.glb",
+    "triangles": 928,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_candle": {
+    "asset": "new_dungeon_candle.glb",
+    "author": "Kay Lousberg",
+    "category": "Luci",
+    "label": "Triplo lume",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.310013771057129,
+      0.540000021457672,
+      0.241195172071457
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/candle_triple.gltf.glb",
+    "triangles": 198,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_chair": {
+    "asset": "new_dungeon_chair.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Sedia di legno",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.519769370555878,
+      0.850000023841858,
+      0.519778609275818
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/chair.gltf.glb",
+    "triangles": 294,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_chest_gold": {
+    "asset": "new_dungeon_chest_gold.glb",
+    "author": "Kay Lousberg",
+    "category": "Decorazioni",
+    "label": "Forziere dorato",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.88923054933548,
+      0.679999947547913,
+      0.756266415119171
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/chest_gold.glb",
+    "triangles": 1568,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_coin_stack": {
+    "asset": "new_dungeon_coin_stack.glb",
+    "author": "Kay Lousberg",
+    "category": "Decorazioni",
+    "label": "Mucchio di monete",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.285589277744293,
+      0.230000004172325,
+      0.32976108789444
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/coin_stack_large.gltf.glb",
+    "triangles": 1776,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_column": {
+    "asset": "new_dungeon_column.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Colonna",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      1.17999994754791
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/column.gltf.glb",
+    "triangles": 44,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_cot": {
+    "asset": "new_dungeon_cot.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Giaciglio",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.590000033378601,
+      0.221301957964897,
+      1.1800000667572
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/bed_floor.gltf.glb",
+    "triangles": 232,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_cracked_table": {
+    "asset": "new_dungeon_cracked_table.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Tavolo distrutto",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.10629749298096,
+      0.472197443246841,
+      1.17999994754791
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/table_medium_broken.gltf.glb",
+    "triangles": 247,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_dirt": {
+    "asset": "new_dungeon_dirt.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Terreno smosso",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.170000001788139,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_A.gltf.glb",
+    "triangles": 45,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_dirt_rock": {
+    "asset": "new_dungeon_dirt_rock.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Terreno roccioso",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.169999986886978,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_dirt_large_rocky.gltf.glb",
+    "triangles": 187,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_dish": {
+    "asset": "new_dungeon_dish.glb",
+    "author": "Kay Lousberg",
+    "category": "Decorazioni",
+    "label": "Piatto del banchetto",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.208237439393997,
+      0.160000011324883,
+      0.197190672159195
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/plate_food_A.gltf.glb",
+    "triangles": 547,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_doorway": {
+    "asset": "new_dungeon_doorway.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Porta della cripta",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.294999957084656
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_doorway.glb",
+    "triangles": 1068,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_foundation": {
+    "asset": "new_dungeon_foundation.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Fondamenta in pietra",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.170000001788139,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_foundation_allsides.gltf.glb",
+    "triangles": 360,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_grate": {
+    "asset": "new_dungeon_grate.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Griglia da pavimento",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.170000001788139,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_grate.gltf.glb",
+    "triangles": 142,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_grate_open": {
+    "asset": "new_dungeon_grate_open.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Botola aperta",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.170000001788139,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_grate_open.gltf.glb",
+    "triangles": 140,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_grille": {
+    "asset": "new_dungeon_grille.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Cancello di ferro",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.294999957084656
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_gated.gltf.glb",
+    "triangles": 449,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_keg": {
+    "asset": "new_dungeon_keg.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Spina da birra",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.1800000667572,
+      0.687577545642853,
+      0.670570373535156
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/keg_decorated.gltf.glb",
+    "triangles": 2058,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_keyrack": {
+    "asset": "new_dungeon_keyrack.glb",
+    "author": "Kay Lousberg",
+    "category": "Decorazioni",
+    "label": "Mazzo di chiavi",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.195059359073639,
+      0.349999994039536,
+      0.110062032938004
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/keyring_hanging.gltf.glb",
+    "triangles": 728,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_log": {
+    "asset": "new_dungeon_log.glb",
+    "author": "Kay Lousberg",
+    "category": "Natura",
+    "label": "Pezzo di tronco",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.990000009536743,
+      0.659999966621399,
+      0.858000040054321
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/trunk_large_A.gltf.glb",
+    "triangles": 204,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_longtable": {
+    "asset": "new_dungeon_longtable.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Tavolata del banchetto",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.607299566268921,
+      0.556285679340363,
+      1.17999994754791
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/table_long_tablecloth_decorated_A.gltf.glb",
+    "triangles": 2035,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_pillar": {
+    "asset": "new_dungeon_pillar.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Pilastro di roccia",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.900000035762787,
+      2.40000009536743,
+      0.900000035762787
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/pillar.gltf.glb",
+    "triangles": 136,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_planks": {
+    "asset": "new_dungeon_planks.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Assi da pavimento",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.150000005960464,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_wood_small.gltf.glb",
+    "triangles": 78,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_plate_stack": {
+    "asset": "new_dungeon_plate_stack.glb",
+    "author": "Kay Lousberg",
+    "category": "Decorazioni",
+    "label": "Servizio di piatti",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.495102792978287,
+      0.280000001192093,
+      0.497543305158615
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/plate_stack.gltf.glb",
+    "triangles": 360,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_rubble": {
+    "asset": "new_dungeon_rubble.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Macerie",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.507472574710846,
+      0.462042361497879
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/rubble_large.gltf.glb",
+    "triangles": 788,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_scaffold": {
+    "asset": "new_dungeon_scaffold.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Ponteggio sul muro",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.294999957084656
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_scaffold.gltf.glb",
+    "triangles": 584,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_shelf_candles": {
+    "asset": "new_dungeon_shelf_candles.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Mensola con candele",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.553209364414215,
+      0.549999952316284,
+      0.27660471200943
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/shelf_small_candles.gltf.glb",
+    "triangles": 231,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_shelves": {
+    "asset": "new_dungeon_shelves.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Scaffale alto",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      1.15049982070923,
+      0.295000016689301
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/shelves.gltf.glb",
+    "triangles": 152,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_small_table": {
+    "asset": "new_dungeon_small_table.glb",
+    "author": "Kay Lousberg",
+    "category": "Arredi",
+    "label": "Tavolino della taverna",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.499866366386414,
+      0.779999971389771,
+      0.582721710205078
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/table_small_decorated_A.gltf.glb",
+    "triangles": 986,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_stairs": {
+    "asset": "new_dungeon_stairs.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Scalinata di pietra",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.784313797950745,
+      0.800000011920929,
+      0.627451062202454
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/stairs.gltf.glb",
+    "triangles": 358,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_stairs_wide": {
+    "asset": "new_dungeon_stairs_wide.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Scalinata ampia",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.09803926944733,
+      0.800000011920929,
+      0.627451062202454
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/stairs_wide.gltf.glb",
+    "triangles": 358,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_stairs_wood": {
+    "asset": "new_dungeon_stairs_wood.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Scalinata di legno",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.648999989032745,
+      0.840000033378601,
+      1.1800000667572
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/stairs_wood.gltf.glb",
+    "triangles": 296,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_tile": {
+    "asset": "new_dungeon_tile.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Lastre di pietra",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.150000005960464,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small.gltf.glb",
+    "triangles": 66,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_tile_broken": {
+    "asset": "new_dungeon_tile_broken.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Lastre rotte",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.150000005960464,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_broken_A.gltf.glb",
+    "triangles": 94,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_tile_trim": {
+    "asset": "new_dungeon_tile_trim.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Lastra decorata",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.169999986886978,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_decorated.gltf.glb",
+    "triangles": 390,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_tile_weeds": {
+    "asset": "new_dungeon_tile_weeds.glb",
+    "author": "Kay Lousberg",
+    "category": "Terreni",
+    "label": "Lastra con erba",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.170000001788139,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_weeds_A.gltf.glb",
+    "triangles": 589,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_torch_floor": {
+    "asset": "new_dungeon_torch_floor.glb",
+    "author": "Kay Lousberg",
+    "category": "Luci",
+    "label": "Torcia accesa",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.430140763521194,
+      0.879999995231628,
+      0.430140763521194
+    ],
+    "solid": false,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/torch_lit.gltf.glb",
+    "triangles": 270,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_wall": {
+    "asset": "new_dungeon_wall.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Muro di pietra",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.294999986886978
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall.gltf.glb",
+    "triangles": 494,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_wall_broken": {
+    "asset": "new_dungeon_wall_broken.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Muro in rovina",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      1.70000004768372,
+      0.294999957084656
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_broken.gltf.glb",
+    "triangles": 784,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_wall_corner": {
+    "asset": "new_dungeon_wall_corner.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Angolo di pietra",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17997121810913,
+      2.40000009536743,
+      1.17999994754791
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_corner.gltf.glb",
+    "triangles": 443,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_wall_cracked": {
+    "asset": "new_dungeon_wall_cracked.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Muro crepato",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.371519923210144
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_cracked.gltf.glb",
+    "triangles": 2010,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_wall_low": {
+    "asset": "new_dungeon_wall_low.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Muretto",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.600000143051147,
+      1.20000004768372,
+      0.300000220537186
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_half.gltf.glb",
+    "triangles": 272,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_wall_shelves": {
+    "asset": "new_dungeon_wall_shelves.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Nicchia con mensole",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.403442025184631
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_shelves.gltf.glb",
+    "triangles": 1582,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_wall_slope": {
+    "asset": "new_dungeon_wall_slope.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Muro inclinato",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.294999957084656
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_sloped.gltf.glb",
+    "triangles": 257,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_wall_split": {
+    "asset": "new_dungeon_wall_split.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Incrocio a T",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.737518191337585
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_Tsplit.gltf.glb",
+    "triangles": 596,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "dungeon_window": {
+    "asset": "new_dungeon_window.glb",
+    "author": "Kay Lousberg",
+    "category": "Strutture",
+    "label": "Finestra aperta",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.294999957084656
+    ],
+    "solid": true,
+    "source": "KayKit-Dungeon-Remastered-1.0-main/addons/kaykit_dungeon_remastered/Assets/gltf/wall_window_open.gltf.glb",
+    "triangles": 604,
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0"
+  },
+  "nature_autumn": {
+    "asset": "new_nature_autumn.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Albero d’autunno",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.928339958190918,
+      2.09999990463257,
+      0.80396568775177
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/tree-default-fall.glb",
+    "triangles": 228,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_bamboo": {
+    "asset": "new_nature_bamboo.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Bambù",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.420341610908508,
+      1.10000002384186,
+      0.380683779716492
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/crops-bamboostageb.glb",
+    "triangles": 564,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_boulder": {
+    "asset": "new_nature_boulder.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Masso irregolare",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.890948474407196,
+      0.499981135129929,
+      1.1800000667572
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/rock-largeb.glb",
+    "triangles": 85,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_bridge": {
+    "asset": "new_nature_bridge.glb",
+    "author": "Kenney",
+    "category": "Strutture",
+    "label": "Ponticello di legno",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.550000011920929,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/bridge-wood.glb",
+    "triangles": 220,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_cactus": {
+    "asset": "new_nature_cactus.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Cactus",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.607583224773407,
+      1.14999997615814,
+      0.519925832748413
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/cactus-tall.glb",
+    "triangles": 122,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_campfire": {
+    "asset": "new_nature_campfire.glb",
+    "author": "Kenney",
+    "category": "Luci",
+    "label": "Falò circolare",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.170008540153503,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/campfire-bricks.glb",
+    "triangles": 120,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_canoe": {
+    "asset": "new_nature_canoe.glb",
+    "author": "Kenney",
+    "category": "Arredi",
+    "label": "Canoa",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.153392881155014,
+      0.0721848905086517,
+      1.1800000667572
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/canoe-paddle.glb",
+    "triangles": 32,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_cave": {
+    "asset": "new_nature_cave.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Grotta rocciosa",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      1.17999994754791,
+      0.198830008506775
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/cliff-cave-rock.glb",
+    "triangles": 64,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_cliff": {
+    "asset": "new_nature_cliff.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Scogliera",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.337000012397766,
+      2.0,
+      0.336999952793121
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/cliff-corner-rock.glb",
+    "triangles": 12,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_flowers": {
+    "asset": "new_nature_flowers.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Fiori viola",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.357987761497498,
+      0.360000014305115,
+      0.412971913814545
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/flower-purpleb.glb",
+    "triangles": 98,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_gate": {
+    "asset": "new_nature_gate.glb",
+    "author": "Kenney",
+    "category": "Strutture",
+    "label": "Cancello in legno",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.680000007152557,
+      0.0826000198721886
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/fence-gate.glb",
+    "triangles": 524,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_grass": {
+    "asset": "new_nature_grass.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Ciuffo d’erba",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.901699900627136,
+      0.270000010728836,
+      0.923320889472961
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/grass-leafslarge.glb",
+    "triangles": 144,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_grass_tile": {
+    "asset": "new_nature_grass_tile.glb",
+    "author": "Kenney",
+    "category": "Terreni",
+    "label": "Prato",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      9.99999974737875e-06,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/ground-grass.glb",
+    "triangles": 2,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_ivy": {
+    "asset": "new_nature_ivy.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Muschio pendente",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.193745762109756,
+      0.580000042915344,
+      0.0424259901046753
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/hanging-moss.glb",
+    "triangles": 52,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_lily": {
+    "asset": "new_nature_lily.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Ninfea",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.693527340888977,
+      0.25,
+      0.800816476345062
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/lily-large.glb",
+    "triangles": 86,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_mushrooms": {
+    "asset": "new_nature_mushrooms.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Colonia di funghi",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.409040659666061,
+      0.380000025033951,
+      0.385626077651978
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/mushroom-redgroup.glb",
+    "triangles": 144,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_oak": {
+    "asset": "new_nature_oak.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Quercia",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.02191007137299,
+      1.95628607273102,
+      1.17999994754791
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/tree-oak.glb",
+    "triangles": 196,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_obelisk": {
+    "asset": "new_nature_obelisk.glb",
+    "author": "Kenney",
+    "category": "Decorazioni",
+    "label": "Obelisco",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.519064545631409,
+      1.48000001907349,
+      0.519064545631409
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/statue-obelisk.glb",
+    "triangles": 38,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_palm": {
+    "asset": "new_nature_palm.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Palma",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.1800000667572,
+      1.14830088615417,
+      1.1800000667572
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/tree-palmdetailedtall.glb",
+    "triangles": 336,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_pine": {
+    "asset": "new_nature_pine.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Pino alto",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.598994672298431,
+      3.0,
+      0.607798159122467
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/tree-pinetallb.glb",
+    "triangles": 78,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_pumpkin": {
+    "asset": "new_nature_pumpkin.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Zucca",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.515517890453339,
+      0.389999985694885,
+      0.527987897396088
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/crop-pumpkin.glb",
+    "triangles": 120,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_reeds": {
+    "asset": "new_nature_reeds.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Foglie da riva",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.410861939191818,
+      0.430000007152557,
+      0.410861939191818
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/plant-flattall.glb",
+    "triangles": 32,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_ring": {
+    "asset": "new_nature_ring.glb",
+    "author": "Kenney",
+    "category": "Decorazioni",
+    "label": "Arco monolitico",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.06000006198883,
+      1.40699124336243,
+      0.706666648387909
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/statue-ring.glb",
+    "triangles": 76,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_river": {
+    "asset": "new_nature_river.glb",
+    "author": "Kenney",
+    "category": "Terreni",
+    "label": "Fiume diritto",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.0500099994242191,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/ground-riverstraight.glb",
+    "triangles": 62,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_river_turn": {
+    "asset": "new_nature_river_turn.glb",
+    "author": "Kenney",
+    "category": "Terreni",
+    "label": "Curva del fiume",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.0500099994242191,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/ground-riverbend.glb",
+    "triangles": 54,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_statue": {
+    "asset": "new_nature_statue.glb",
+    "author": "Kenney",
+    "category": "Decorazioni",
+    "label": "Testa antica",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.762299954891205,
+      1.04999995231628,
+      0.582141280174255
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/statue-head.glb",
+    "triangles": 196,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_stone_circle": {
+    "asset": "new_nature_stone_circle.glb",
+    "author": "Kenney",
+    "category": "Terreni",
+    "label": "Pavimento in cerchio",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.1800000667572,
+      0.0500000007450581,
+      1.1800000667572
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/path-stonecircle.glb",
+    "triangles": 164,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_stump": {
+    "asset": "new_nature_stump.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Ceppo cavo",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      0.401193201541901,
+      0.75,
+      0.417479366064072
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/stump-oldtall.glb",
+    "triangles": 120,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_tall_tree": {
+    "asset": "new_nature_tall_tree.glb",
+    "author": "Kenney",
+    "category": "Natura",
+    "label": "Albero slanciato",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.58444619178772,
+      1.06916165351868
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/tree-thin.glb",
+    "triangles": 228,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_tent": {
+    "asset": "new_nature_tent.glb",
+    "author": "Kenney",
+    "category": "Arredi",
+    "label": "Tenda da campo",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.756787240505219,
+      0.898761868476868
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/tent-detailedopen.glb",
+    "triangles": 232,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_waterfall": {
+    "asset": "new_nature_waterfall.glb",
+    "author": "Kenney",
+    "category": "Strutture",
+    "label": "Cascata sulla roccia",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      2.40000009536743,
+      0.198830008506775
+    ],
+    "solid": true,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/cliff-waterfall-rock.glb",
+    "triangles": 34,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "nature_wood_path": {
+    "asset": "new_nature_wood_path.glb",
+    "author": "Kenney",
+    "category": "Terreni",
+    "label": "Pedana di legno",
+    "license": "CC0-1.0",
+    "scale": 1.0,
+    "size_xyz": [
+      1.17999994754791,
+      0.0500000007450581,
+      1.17999994754791
+    ],
+    "solid": false,
+    "source": "https://raw.githubusercontent.com/Hidencod/tge-assets/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs/nature-kit/path-wood.glb",
+    "triangles": 60,
+    "url": "https://kenney.nl/assets/nature-kit"
+  },
+  "skeleton_mage": {
+    "label": "Mago dei resti",
+    "category": "Nemici kit",
+    "asset": "skeleton_mage.glb",
+    "scale": 0.69,
+    "solid": false,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+    "enemy": true,
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "skeleton_minion": {
+    "label": "Servitore ossuto",
+    "category": "Nemici kit",
+    "asset": "skeleton_minion.glb",
+    "scale": 0.69,
+    "solid": false,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+    "enemy": true,
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "skeleton_rogue": {
+    "label": "Ladro ossuto",
+    "category": "Nemici kit",
+    "asset": "skeleton_rogue.glb",
+    "scale": 0.71,
+    "solid": false,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+    "enemy": true,
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "skeleton_warrior": {
+    "label": "Guerriero ossuto",
+    "category": "Nemici kit",
+    "asset": "skeleton_warrior.glb",
+    "scale": 0.72,
+    "solid": false,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+    "enemy": true,
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "creature_bat": {
+    "label": "Pipistrello del sottoscala",
+    "category": "Nemici kit",
+    "asset": "creature_bat.glb",
+    "scale": 0.51,
+    "solid": false,
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "url": "https://quaternius.com/packs/cutemonsters.html",
+    "enemy": true,
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "creature_ghost": {
+    "label": "Fantasma della cantina",
+    "category": "Nemici kit",
+    "asset": "creature_ghost.glb",
+    "scale": 0.93,
+    "solid": false,
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "url": "https://quaternius.com/packs/cutemonsters.html",
+    "enemy": true,
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "creature_mushroom": {
+    "label": "Fungo errante",
+    "category": "Nemici kit",
+    "asset": "creature_mushroom.glb",
+    "scale": 0.61,
+    "solid": false,
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "url": "https://quaternius.com/packs/cutemonsters.html",
+    "enemy": true,
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "creature_tree": {
+    "label": "Sentinella di corteccia",
+    "category": "Nemici kit",
+    "asset": "creature_tree.glb",
+    "scale": 0.74,
+    "solid": false,
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "url": "https://quaternius.com/packs/cutemonsters.html",
+    "enemy": true,
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_tree_1_a": {
+    "label": "Albero dalla chioma ampia",
+    "category": "Bosco KayKit",
+    "asset": "woodland_tree_1_a.glb",
+    "scale": 0.72,
+    "solid": true,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_tree_2_a": {
+    "label": "Albero dalla chioma alta",
+    "category": "Bosco KayKit",
+    "asset": "woodland_tree_2_a.glb",
+    "scale": 0.69,
+    "solid": true,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_tree_3_a": {
+    "label": "Albero dalla chioma tonda",
+    "category": "Bosco KayKit",
+    "asset": "woodland_tree_3_a.glb",
+    "scale": 0.85,
+    "solid": true,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_tree_4_a": {
+    "label": "Albero slanciato",
+    "category": "Bosco KayKit",
+    "asset": "woodland_tree_4_a.glb",
+    "scale": 0.63,
+    "solid": true,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_tree_bare_1_a": {
+    "label": "Albero spoglio",
+    "category": "Bosco KayKit",
+    "asset": "woodland_tree_bare_1_a.glb",
+    "scale": 0.9,
+    "solid": true,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_rock_1_a": {
+    "label": "Masso basso",
+    "category": "Bosco KayKit",
+    "asset": "woodland_rock_1_a.glb",
+    "scale": 1.0,
+    "solid": true,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_rock_2_c": {
+    "label": "Masso alto",
+    "category": "Bosco KayKit",
+    "asset": "woodland_rock_2_c.glb",
+    "scale": 0.85,
+    "solid": true,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_rock_3_b": {
+    "label": "Affioramento di roccia",
+    "category": "Bosco KayKit",
+    "asset": "woodland_rock_3_b.glb",
+    "scale": 1.0,
+    "solid": true,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_bush_1_a": {
+    "label": "Cespuglio basso",
+    "category": "Bosco KayKit",
+    "asset": "woodland_bush_1_a.glb",
+    "scale": 1.64,
+    "solid": false,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_bush_3_a": {
+    "label": "Cespuglio fitto",
+    "category": "Bosco KayKit",
+    "asset": "woodland_bush_3_a.glb",
+    "scale": 0.95,
+    "solid": false,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_grass_1_c": {
+    "label": "Ciuffi d’erba",
+    "category": "Bosco KayKit",
+    "asset": "woodland_grass_1_c.glb",
+    "scale": 0.85,
+    "solid": false,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "woodland_grass_2_a": {
+    "label": "Erba slanciata",
+    "category": "Bosco KayKit",
+    "asset": "woodland_grass_2_a.glb",
+    "scale": 0.57,
+    "solid": false,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-forest",
+    "size_xyz": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}
