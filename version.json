@@ -1,0 +1,9 @@
+{
+  "version": 101,
+  "pck": "game-101.pck",
+  "size": 98898336,
+  "sha256": "fa495eca822957d7ab4b4388e0ba5456f529d84c94c0310d13f78bc32bc3b779",
+  "min_launcher": 1,
+  "notes": "Corregge appoggi e scatti nelle camminate laterali[mobile-only]",
+  "published": "2026-12-17T20:59:40+0000"
+}

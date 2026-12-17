@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#131416">
+<meta name="robots" content="noindex">
+<title>Afterlife Padova · Gioca la demo</title>
+<link rel="preload" href="assets/inter.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:'Inter';src:url('assets/inter.woff') format('woff');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#fff;background:#0B0B0B url(assets/bg_v5.jpg) center/cover fixed;min-height:100%}
+.root{min-height:100vh;min-height:100dvh;max-width:420px;margin:0 auto;padding:30px 20px 18px;display:flex;flex-direction:column}
+.logo{display:flex;justify-content:center}
+.logo img{width:230px;height:auto;filter:drop-shadow(0 3px 8px rgba(0,0,0,.8)) drop-shadow(0 0 14px rgba(255,106,0,.22))}
+.card{position:relative;margin-top:44px;border-radius:17px;background:rgba(19,20,22,.94);border:1px solid #2C2F36;border-top:1.5px solid #FF6A00;box-shadow:0 14px 40px rgba(0,0,0,.67),0 -2px 22px rgba(255,106,0,.16);padding:20px 18px;display:flex;flex-direction:column;gap:14px}
+h1{font-size:20px;line-height:1.2;font-weight:800;text-align:center;letter-spacing:-.005em}
+.pick{display:flex;gap:12px}
+.tile{flex:1;position:relative;height:218px;border-radius:12px;background:#1F2126;border:1.5px solid #2C2F36;box-shadow:0 2px 8px rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;overflow:hidden;cursor:pointer;font:inherit;color:inherit;padding:0;-webkit-tap-highlight-color:transparent;transition:border-color .15s,box-shadow .15s}
+.tile img{height:178px;width:auto;margin-top:6px;display:block;transition:opacity .15s,filter .15s;pointer-events:none}
+.tile span{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;color:#fff;background:rgba(44,47,54,.55)}
+.tile.sel{border-color:#FF6A00;box-shadow:0 0 22px -4px #FF6A00aa,0 2px 8px rgba(0,0,0,.35)}
+.tile.sel span{background:#FF6A00}
+.tile.dim img{opacity:.45;filter:saturate(.6)}
+.step2{display:none;flex-direction:column;gap:14px}
+.on .step2{display:flex}
+label{font-size:13px;font-weight:600;color:#A8ADB6;margin-bottom:-6px}
+input{height:50px;border-radius:12px;background:#1F2126;border:1.5px solid #2C2F36;padding:0 16px;font:600 17px 'Inter',system-ui,sans-serif;color:#fff;outline:none;caret-color:#FF6A00;width:100%}
+input:focus{border-color:#FF6A00;box-shadow:0 0 18px -8px #FF6A00}
+input::placeholder{color:#6E737C}
+button.btn{height:54px;border:0;border-radius:12px;background:#FF6A00;color:#fff;font:800 18px 'Inter',system-ui,sans-serif;box-shadow:0 0 28px -6px #FF6A00aa;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button.btn:disabled{opacity:.45;box-shadow:none;cursor:default}
+.sp{flex:1;min-height:24px}
+.foot{text-align:center;font-size:12px;font-weight:600;color:#A8ADB6;text-shadow:0 1px 3px rgba(0,0,0,.85)}
+.foot a{color:inherit;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<div class="root">
+ <div class="logo"><img src="assets/wordmark.png" alt="Afterlife Padova" width="230" height="51"></div>
+ <form class="card" id="card" autocomplete="off">
+  <h1>Sei un maschietto o una femminuccia?</h1>
+  <div class="pick">
+   <button type="button" class="tile" data-sesso="m"><img src="assets/eroe-maschio-base-256.webp" alt=""><span>Maschietto</span></button>
+   <button type="button" class="tile" data-sesso="f"><img src="assets/eroe-femmina-base-256.webp" alt=""><span>Femminuccia</span></button>
+  </div>
+  <div class="step2">
+   <label for="nome">Come si chiama il tuo eroe?</label>
+   <input id="nome" name="nome" maxlength="20" placeholder="Scrivi il nome" enterkeyhint="go" autocapitalize="words" spellcheck="false">
+   <button type="submit" class="btn" id="ok" disabled>Conferma</button>
+  </div>
+ </form>
+ <div class="sp"></div>
+ <div class="foot"><a href="https://dalibordimitraski-boop.github.io/afterlife-app-updates/" target="_blank" rel="noopener">Scarica l'app per il gioco completo</a></div>
+</div>
+<script>
+(function () {
+	var card = document.getElementById('card');
+	var nome = document.getElementById('nome');
+	var ok = document.getElementById('ok');
+	var tiles = document.querySelectorAll('.tile');
+	var sesso = '';
+	var prefetched = false;
+	function prefetch() {
+		// mentre si sceglie, il browser inizia a scaricare il gioco
+		if (prefetched) return; prefetched = true;
+		['gioco.wasm', 'gioco.pck', 'gioco.js'].forEach(function (f) {
+			var l = document.createElement('link'); l.rel = 'prefetch'; l.href = f; document.head.appendChild(l);
+		});
+	}
+	tiles.forEach(function (t) {
+		t.addEventListener('click', function () {
+			sesso = t.getAttribute('data-sesso');
+			tiles.forEach(function (o) { o.classList.toggle('sel', o === t); o.classList.toggle('dim', o !== t); });
+			card.classList.add('on');
+			prefetch();
+			setTimeout(function () { nome.focus(); }, 30);
+		});
+	});
+	nome.addEventListener('input', function () { ok.disabled = nome.value.trim() === ''; });
+	card.addEventListener('submit', function (e) {
+		e.preventDefault();
+		var n = nome.value.trim().slice(0, 20);
+		if (!sesso || !n) return;
+		try { localStorage.setItem('afterlife_demo', JSON.stringify({ sesso: sesso, nome: n })); } catch (err) {}
+		location.href = 'gioco.html?screen=home&sesso=' + sesso + '&nome=' + encodeURIComponent(n);
+	});
+}());
+</script>
+</body>
+</html>

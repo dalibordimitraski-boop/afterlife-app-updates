@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#131416">
+<meta name="robots" content="noindex">
+<title>Afterlife Padova · Demo</title>
+<style>
+@font-face{font-family:'Inter';src:url('assets/inter.woff') format('woff');font-weight:100 900;font-display:swap}
+html,body,#canvas{margin:0;padding:0;border:0}
+body{color:#fff;background:#131416;overflow:hidden;touch-action:none;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#canvas{display:block}
+#canvas:focus{outline:none}
+#status{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:30px 20px 18px;box-sizing:border-box;background:#0B0B0B url('assets/bg_v5.jpg') center/cover;visibility:hidden;z-index:2}
+#status .logo{width:230px;max-width:70vw;height:auto;filter:drop-shadow(0 3px 8px rgba(0,0,0,.8)) drop-shadow(0 0 14px rgba(255,106,0,.22))}
+.card{margin-top:44px;width:100%;max-width:380px;box-sizing:border-box;border-radius:17px;background:rgba(19,20,22,.94);border:1px solid #2C2F36;border-top:1.5px solid #FF6A00;box-shadow:0 14px 40px rgba(0,0,0,.67),0 -2px 22px rgba(255,106,0,.16);padding:22px 18px;display:flex;flex-direction:column;gap:14px}
+.card h1{margin:0;font-size:20px;line-height:1.2;font-weight:800;text-align:center}
+.card p{margin:0;font-size:13px;font-weight:600;color:#A8ADB6;text-align:center}
+.bar{height:10px;border-radius:12px;background:#1F2126;border:1px solid #2C2F36;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#FF6A00;border-radius:12px;box-shadow:0 0 14px #FF6A00aa;transition:width .2s}
+.bar.indet i{width:35%;animation:ind 1.1s ease-in-out infinite}
+@keyframes ind{0%{margin-left:-35%}100%{margin-left:100%}}
+#status-notice{display:none;font-size:14px;font-weight:600;color:#fff;background:#1F2126;border:1px solid #FF6A00;border-radius:12px;padding:12px;text-align:center;line-height:1.35}
+</style>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="gioco.icon.png" />
+<link rel="apple-touch-icon" href="gioco.apple-touch-icon.png"/>
+
+</head>
+<body>
+<canvas id="canvas">Il tuo browser non supporta il canvas.</canvas>
+<noscript>Per giocare alla demo serve JavaScript.</noscript>
+<div id="status">
+ <img class="logo" src="assets/wordmark.png" alt="Afterlife Padova">
+ <div class="card">
+  <h1 id="status-title">Sto aprendo il locale…</h1>
+  <div class="bar indet" id="bar"><i id="bar-fill"></i></div>
+  <p id="status-mb">Caricamento della demo</p>
+  <div id="status-notice"></div>
+ </div>
+</div>
+<script src="gioco.js"></script>
+<script>
+const GODOT_CONFIG = Object.assign({"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"gioco","experimentalVK":false,"fileSizes":{"gioco.pck":30116180,"gioco.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}, { persistentPaths: [] }); // demo: nulla viene salvato
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+(function () {
+	const overlay = document.getElementById('status');
+	const bar = document.getElementById('bar');
+	const fill = document.getElementById('bar-fill');
+	const mb = document.getElementById('status-mb');
+	const notice = document.getElementById('status-notice');
+	overlay.style.visibility = 'visible';
+	function fail(err) {
+		console.error(err);
+		document.getElementById('status-title').textContent = 'La demo non si è aperta';
+		bar.style.display = 'none';
+		mb.textContent = 'Prova ad aggiornare la pagina, oppure scarica l\'app.';
+		notice.textContent = (err && err.message) ? err.message : String(err);
+		notice.style.display = 'block';
+	}
+	const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
+	if (missing.length !== 0) {
+		fail(new Error('Questo browser non supporta: ' + missing.join(', ')));
+		return;
+	}
+	engine.startGame({
+		onProgress: function (current, total) {
+			if (current > 0 && total > 0) {
+				bar.classList.remove('indet');
+				fill.style.width = Math.min(100, (current / total) * 100).toFixed(1) + '%';
+				mb.textContent = (current / 1048576).toFixed(1) + ' MB di ' + (total / 1048576).toFixed(1) + ' MB';
+			}
+		},
+	}).then(function () {
+		mb.textContent = 'Quasi pronto…';
+		setTimeout(function () { overlay.remove(); }, 400);
+	}, fail);
+}());
+</script>
+</body>
+</html>
+
